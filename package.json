@@ -1,5 +1,5 @@
 {
-  "name": "trendlens-app",
+  "name": "trendlens-2026",
   "version": "1.0.0",
   "scripts": {
     "dev": "next dev",
@@ -12,6 +12,7 @@
     "react-dom": "latest",
     "tailwindcss": "latest",
     "postcss": "latest",
-    "autoprefixer": "latest"
+    "autoprefixer": "latest",
+    "lucide-react": "latest"
   }
 }
